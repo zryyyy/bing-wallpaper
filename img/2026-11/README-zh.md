@@ -127,4 +127,12 @@
       2026-11-27 <a href="https://www.bing.com/th?id=OHR.VltavaPrague_ZH-CN9898139716_UHD.jpg">Download</a>
     </td>
   </tr>
+  <tr>
+    <td align="center">
+      <img src="https://www.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_UHD.jpg" alt="俯瞰挪威特罗姆瑟的索马若伊大桥 (© Roberto Moiola/Sysaworld/Getty Images)" /><br>
+      2026-11-28 <a href="https://www.bing.com/th?id=OHR.SommaroyBridge_ZH-CN0060105443_UHD.jpg">Download</a>
+    </td>
+    <td></td>
+    <td></td>
+  </tr>
 </table>
