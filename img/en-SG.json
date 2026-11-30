@@ -1,15 +1,5 @@
 [
   {
-    "date": "20261030",
-    "url": "https://www.bing.com/th?id=OHR.AutumnCranes_ROW2927926233_UHD.jpg",
-    "copyright": "Sandhill cranes, Bosque del Apache National Wildlife Refuge, New Mexico, USA (© Terry St.Louis/Getty Images)"
-  },
-  {
-    "date": "20261031",
-    "url": "https://www.bing.com/th?id=OHR.AlpineBraies_ROW3051494546_UHD.jpg",
-    "copyright": "Lake Braies, Fanes‑Sennes‑Braies Nature Park, Dolomites, Italy (© leonid_tit/Getty Images)"
-  },
-  {
     "date": "20261101",
     "url": "https://www.bing.com/th?id=OHR.SchwarzwaldAutumn_ROW3364796116_UHD.jpg",
     "copyright": "Black Forest, Baden-Württemberg, Germany (© Britus/Getty Images)"
@@ -148,5 +138,15 @@
     "date": "20261128",
     "url": "https://www.bing.com/th?id=OHR.VltavaPrague_ROW8370257581_UHD.jpg",
     "copyright": "Old town and Vltava River, Prague, Czechia (© Lara_Uhryn/Getty Images)"
+  },
+  {
+    "date": "20261129",
+    "url": "https://www.bing.com/th?id=OHR.SommaroyBridge_ROW8783121645_UHD.jpg",
+    "copyright": "Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)"
+  },
+  {
+    "date": "20261130",
+    "url": "https://www.bing.com/th?id=OHR.QuiraingSkye_ROW8702099917_UHD.jpg",
+    "copyright": "The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)"
   }
 ]

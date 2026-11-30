@@ -132,7 +132,13 @@
       <img src="https://www.bing.com/th?id=OHR.VltavaPrague_ROW8370257581_UHD.jpg" alt="Old town and Vltava River, Prague, Czechia (© Lara_Uhryn/Getty Images)" /><br>
       2026-11-28 <a href="https://www.bing.com/th?id=OHR.VltavaPrague_ROW8370257581_UHD.jpg">Download</a>
     </td>
-    <td></td>
-    <td></td>
+    <td align="center">
+      <img src="https://www.bing.com/th?id=OHR.SommaroyBridge_ROW8783121645_UHD.jpg" alt="Sommarøy Bridge from above, Tromso, Norway (© Roberto Moiola/Sysaworld/Getty Images)" /><br>
+      2026-11-29 <a href="https://www.bing.com/th?id=OHR.SommaroyBridge_ROW8783121645_UHD.jpg">Download</a>
+    </td>
+    <td align="center">
+      <img src="https://www.bing.com/th?id=OHR.QuiraingSkye_ROW8702099917_UHD.jpg" alt="The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)" /><br>
+      2026-11-30 <a href="https://www.bing.com/th?id=OHR.QuiraingSkye_ROW8702099917_UHD.jpg">Download</a>
+    </td>
   </tr>
 </table>
