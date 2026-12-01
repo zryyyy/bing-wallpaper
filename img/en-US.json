@@ -1,10 +1,5 @@
 [
   {
-    "date": "20261101",
-    "url": "https://www.bing.com/th?id=OHR.NativeBaskets_EN-US0205712064_UHD.jpg",
-    "copyright": "Handmade baskets, Santa Fe, New Mexico (© Patrick Lane/Getty Images)"
-  },
-  {
     "date": "20261102",
     "url": "https://www.bing.com/th?id=OHR.HudsonBear_EN-US0297833232_UHD.jpg",
     "copyright": "Polar bear and cubs by Hudson Bay, Manitoba, Canada (© Danita Delimont/Adobe Stock)"
@@ -148,5 +143,10 @@
     "date": "20261130",
     "url": "https://www.bing.com/th?id=OHR.QuiraingSkye_EN-US6751305839_UHD.jpg",
     "copyright": "The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)"
+  },
+  {
+    "date": "20261201",
+    "url": "https://www.bing.com/th?id=OHR.EmperorAntarctica_EN-US6872270978_UHD.jpg",
+    "copyright": "Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)"
   }
 ]

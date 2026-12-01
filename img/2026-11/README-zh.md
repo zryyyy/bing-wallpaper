@@ -136,6 +136,9 @@
       <img src="https://www.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_UHD.jpg" alt="奎雷英，特罗特尼什半岛，斯凯岛，苏格兰 (© Matt Anderson Photography/Getty Images)" /><br>
       2026-11-29 <a href="https://www.bing.com/th?id=OHR.QuiraingSkye_ZH-CN0793055710_UHD.jpg">Download</a>
     </td>
-    <td></td>
+    <td align="center">
+      <img src="https://www.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_UHD.jpg" alt="帝企鹅，毛德皇后地，南极洲 (© Stefan Christmann/Nature Picture Library)" /><br>
+      2026-11-30 <a href="https://www.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_UHD.jpg">Download</a>
+    </td>
   </tr>
 </table>

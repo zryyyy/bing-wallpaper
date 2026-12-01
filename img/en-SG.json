@@ -1,10 +1,5 @@
 [
   {
-    "date": "20261101",
-    "url": "https://www.bing.com/th?id=OHR.SchwarzwaldAutumn_ROW3364796116_UHD.jpg",
-    "copyright": "Black Forest, Baden-Württemberg, Germany (© Britus/Getty Images)"
-  },
-  {
     "date": "20261102",
     "url": "https://www.bing.com/th?id=OHR.HudsonBear_ROW5956466149_UHD.jpg",
     "copyright": "Polar bear and cubs by Hudson Bay, Manitoba, Canada (© Danita Delimont/Adobe Stock)"
@@ -148,5 +143,10 @@
     "date": "20261130",
     "url": "https://www.bing.com/th?id=OHR.QuiraingSkye_ROW8702099917_UHD.jpg",
     "copyright": "The Quiraing, Trotternish, Isle of Skye, Scotland (© Matt Anderson Photography/Getty Images)"
+  },
+  {
+    "date": "20261201",
+    "url": "https://www.bing.com/th?id=OHR.EmperorAntarctica_ROW7975409903_UHD.jpg",
+    "copyright": "Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)"
   }
 ]
