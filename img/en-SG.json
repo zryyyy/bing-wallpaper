@@ -1,10 +1,5 @@
 [
   {
-    "date": "20261102",
-    "url": "https://www.bing.com/th?id=OHR.HudsonBear_ROW5956466149_UHD.jpg",
-    "copyright": "Polar bear and cubs by Hudson Bay, Manitoba, Canada (© Danita Delimont/Adobe Stock)"
-  },
-  {
     "date": "20261103",
     "url": "https://www.bing.com/th?id=OHR.Camburiu_ROW3589076688_UHD.jpg",
     "copyright": "Taquaras Beach, Balneário Camboriú, Brazil (© MaRabelo/Getty Images)"
@@ -148,5 +143,10 @@
     "date": "20261201",
     "url": "https://www.bing.com/th?id=OHR.EmperorAntarctica_ROW7975409903_UHD.jpg",
     "copyright": "Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)"
+  },
+  {
+    "date": "20261202",
+    "url": "https://www.bing.com/th?id=OHR.LimestonePhilippines_ROW9042129941_UHD.jpg",
+    "copyright": "Lagoons and limestone cliffs, Coron, Palawan, Philippines (© R.M. Nunes/Getty Images)"
   }
 ]
