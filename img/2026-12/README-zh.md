@@ -10,6 +10,9 @@
       <img src="https://www.bing.com/th?id=OHR.FicasBenghalensis_ZH-CN3012138144_UHD.jpg" alt="拱门遗迹上的孟加拉榕，伦滕波尔国家公园，印度 (© Vincent Grafhorst/Minden Pictures)" /><br>
       2026-12-02 <a href="https://www.bing.com/th?id=OHR.FicasBenghalensis_ZH-CN3012138144_UHD.jpg">Download</a>
     </td>
-    <td></td>
+    <td align="center">
+      <img src="https://www.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_UHD.jpg" alt="雌猎豹与幼崽，桑布鲁地区，肯尼亚 (© Andy Rouse/Nature Picture Library)" /><br>
+      2026-12-03 <a href="https://www.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_UHD.jpg">Download</a>
+    </td>
   </tr>
 </table>

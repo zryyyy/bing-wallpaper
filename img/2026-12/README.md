@@ -10,6 +10,9 @@
       <img src="https://www.bing.com/th?id=OHR.LimestonePhilippines_ROW9042129941_UHD.jpg" alt="Lagoons and limestone cliffs, Coron, Palawan, Philippines (© R.M. Nunes/Getty Images)" /><br>
       2026-12-02 <a href="https://www.bing.com/th?id=OHR.LimestonePhilippines_ROW9042129941_UHD.jpg">Download</a>
     </td>
-    <td></td>
+    <td align="center">
+      <img src="https://www.bing.com/th?id=OHR.FicasBenghalensis_ROW3438820902_UHD.jpg" alt="Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures)" /><br>
+      2026-12-03 <a href="https://www.bing.com/th?id=OHR.FicasBenghalensis_ROW3438820902_UHD.jpg">Download</a>
+    </td>
   </tr>
 </table>
