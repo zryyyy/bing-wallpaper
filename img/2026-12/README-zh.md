@@ -15,4 +15,12 @@
       2026-12-03 <a href="https://www.bing.com/th?id=OHR.CheetahLove_ZH-CN3674247757_UHD.jpg">Download</a>
     </td>
   </tr>
+  <tr>
+    <td align="center">
+      <img src="https://www.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_UHD.jpg" alt="鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国 (© Diana Robinson Photography/Getty Images)" /><br>
+      2026-12-04 <a href="https://www.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_UHD.jpg">Download</a>
+    </td>
+    <td></td>
+    <td></td>
+  </tr>
 </table>

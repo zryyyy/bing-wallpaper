@@ -15,4 +15,15 @@
       2026-12-03 <a href="https://www.bing.com/th?id=OHR.FicasBenghalensis_ROW3438820902_UHD.jpg">Download</a>
     </td>
   </tr>
+  <tr>
+    <td align="center">
+      <img src="https://www.bing.com/th?id=OHR.CheetahLove_ROW9267659569_UHD.jpg" alt="Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library)" /><br>
+      2026-12-04 <a href="https://www.bing.com/th?id=OHR.CheetahLove_ROW9267659569_UHD.jpg">Download</a>
+    </td>
+    <td align="center">
+      <img src="https://www.bing.com/th?id=OHR.SanibelMangroves_ROW8841407540_UHD.jpg" alt="Bowman's Beach Mangrove Canal, Sanibel Island, Florida, USA (© Diana Robinson Photography/Getty Images)" /><br>
+      2026-12-05 <a href="https://www.bing.com/th?id=OHR.SanibelMangroves_ROW8841407540_UHD.jpg">Download</a>
+    </td>
+    <td></td>
+  </tr>
 </table>
