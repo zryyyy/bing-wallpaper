@@ -20,7 +20,10 @@
       <img src="https://www.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_UHD.jpg" alt="鲍曼海滩红树林运河，萨尼贝尔岛，佛罗里达州，美国 (© Diana Robinson Photography/Getty Images)" /><br>
       2026-12-04 <a href="https://www.bing.com/th?id=OHR.SanibelMangroves_ZH-CN3894715519_UHD.jpg">Download</a>
     </td>
-    <td></td>
+    <td align="center">
+      <img src="https://www.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_UHD.jpg" alt="俯瞰多瑙河的渔人堡，布达佩斯，匈牙利 (© ZoltanGabor/Getty Images)" /><br>
+      2026-12-05 <a href="https://www.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_UHD.jpg">Download</a>
+    </td>
     <td></td>
   </tr>
 </table>
