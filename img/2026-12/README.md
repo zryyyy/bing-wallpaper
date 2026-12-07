@@ -24,6 +24,17 @@
       <img src="https://www.bing.com/th?id=OHR.SanibelMangroves_ROW8841407540_UHD.jpg" alt="Bowman's Beach Mangrove Canal, Sanibel Island, Florida, USA (© Diana Robinson Photography/Getty Images)" /><br>
       2026-12-05 <a href="https://www.bing.com/th?id=OHR.SanibelMangroves_ROW8841407540_UHD.jpg">Download</a>
     </td>
+    <td align="center">
+      <img src="https://www.bing.com/th?id=OHR.BlueDanube_ROW8965665045_UHD.jpg" alt="Fisherman's Bastion overlooking the Danube, Budapest, Hungary (© ZoltanGabor/Getty Images)" /><br>
+      2026-12-06 <a href="https://www.bing.com/th?id=OHR.BlueDanube_ROW8965665045_UHD.jpg">Download</a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://www.bing.com/th?id=OHR.BNPsunrise_ROW9591741388_UHD.jpg" alt="Moraine Lake, Banff National Park, Canada (© sara_winter/Getty Images)" /><br>
+      2026-12-07 <a href="https://www.bing.com/th?id=OHR.BNPsunrise_ROW9591741388_UHD.jpg">Download</a>
+    </td>
+    <td></td>
     <td></td>
   </tr>
 </table>

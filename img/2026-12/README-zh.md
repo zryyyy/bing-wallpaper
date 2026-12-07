@@ -24,6 +24,9 @@
       <img src="https://www.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_UHD.jpg" alt="俯瞰多瑙河的渔人堡，布达佩斯，匈牙利 (© ZoltanGabor/Getty Images)" /><br>
       2026-12-05 <a href="https://www.bing.com/th?id=OHR.BlueDanube_ZH-CN4053999132_UHD.jpg">Download</a>
     </td>
-    <td></td>
+    <td align="center">
+      <img src="https://www.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_UHD.jpg" alt="喀纳斯冬日雪景，新疆，中国 (© HuanPhoto/Shutterstock)" /><br>
+      2026-12-06 <a href="https://www.bing.com/th?id=OHR.DaxueY26_ZH-CN4028726564_UHD.jpg">Download</a>
+    </td>
   </tr>
 </table>
