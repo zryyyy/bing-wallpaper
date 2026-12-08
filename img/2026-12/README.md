@@ -34,7 +34,10 @@
       <img src="https://www.bing.com/th?id=OHR.BNPsunrise_ROW9591741388_UHD.jpg" alt="Moraine Lake, Banff National Park, Canada (© sara_winter/Getty Images)" /><br>
       2026-12-07 <a href="https://www.bing.com/th?id=OHR.BNPsunrise_ROW9591741388_UHD.jpg">Download</a>
     </td>
-    <td></td>
+    <td align="center">
+      <img src="https://www.bing.com/th?id=OHR.LaplandTree_ROW9085813836_UHD.jpg" alt="Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)" /><br>
+      2026-12-08 <a href="https://www.bing.com/th?id=OHR.LaplandTree_ROW9085813836_UHD.jpg">Download</a>
+    </td>
     <td></td>
   </tr>
 </table>
