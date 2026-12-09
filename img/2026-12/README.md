@@ -38,6 +38,9 @@
       <img src="https://www.bing.com/th?id=OHR.LaplandTree_ROW9085813836_UHD.jpg" alt="Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)" /><br>
       2026-12-08 <a href="https://www.bing.com/th?id=OHR.LaplandTree_ROW9085813836_UHD.jpg">Download</a>
     </td>
-    <td></td>
+    <td align="center">
+      <img src="https://www.bing.com/th?id=OHR.TempleApollo_ROW9819546049_UHD.jpg" alt="Temple of Apollo in Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images)" /><br>
+      2026-12-09 <a href="https://www.bing.com/th?id=OHR.TempleApollo_ROW9819546049_UHD.jpg">Download</a>
+    </td>
   </tr>
 </table>

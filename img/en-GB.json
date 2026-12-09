@@ -1,10 +1,5 @@
 [
   {
-    "date": "20261109",
-    "url": "https://www.bing.com/th?id=OHR.TrianaSpain_EN-GB4312074959_UHD.jpg",
-    "copyright": "Historic district of Triana, Seville, Spain (© Andrzej Rostek/Getty Images)"
-  },
-  {
     "date": "20261110",
     "url": "https://www.bing.com/th?id=OHR.RoseIsland_EN-GB4222638797_UHD.jpg",
     "copyright": "Aerial view of Rose Island, The Bahamas (© Abstract Aerial Art/Getty Images)"
@@ -148,5 +143,10 @@
     "date": "20261208",
     "url": "https://www.bing.com/th?id=OHR.LaplandTree_EN-GB5104604888_UHD.jpg",
     "copyright": "Snow-covered forest under the Northern Lights, Levi, Lapland, Finland (© Roberto Moiola/Getty Images)"
+  },
+  {
+    "date": "20261209",
+    "url": "https://www.bing.com/th?id=OHR.TempleApollo_EN-GB0738233131_UHD.jpg",
+    "copyright": "Temple of Apollo in Side, Antalya, Türkiye (© ozgurdonmaz/Getty Images)"
   }
 ]
