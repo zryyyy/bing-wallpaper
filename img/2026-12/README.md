@@ -43,4 +43,12 @@
       2026-12-09 <a href="https://www.bing.com/th?id=OHR.TempleApollo_ROW9819546049_UHD.jpg">Download</a>
     </td>
   </tr>
+  <tr>
+    <td align="center">
+      <img src="https://www.bing.com/th?id=OHR.CheshireDeer_ROW9157355390_UHD.jpg" alt="Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library)" /><br>
+      2026-12-10 <a href="https://www.bing.com/th?id=OHR.CheshireDeer_ROW9157355390_UHD.jpg">Download</a>
+    </td>
+    <td></td>
+    <td></td>
+  </tr>
 </table>
