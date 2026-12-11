@@ -43,4 +43,12 @@
       2026-12-09 <a href="https://www.bing.com/th?id=OHR.CheshireDeer_ZH-CN4262413621_UHD.jpg">Download</a>
     </td>
   </tr>
+  <tr>
+    <td align="center">
+      <img src="https://www.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_UHD.jpg" alt="喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度 (© anand purohit/Getty Images)" /><br>
+      2026-12-10 <a href="https://www.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_UHD.jpg">Download</a>
+    </td>
+    <td></td>
+    <td></td>
+  </tr>
 </table>

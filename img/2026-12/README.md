@@ -48,7 +48,10 @@
       <img src="https://www.bing.com/th?id=OHR.CheshireDeer_ROW9157355390_UHD.jpg" alt="Fallow deer at dawn, Cheshire, England (© Ben Hall/Nature Picture Library)" /><br>
       2026-12-10 <a href="https://www.bing.com/th?id=OHR.CheshireDeer_ROW9157355390_UHD.jpg">Download</a>
     </td>
-    <td></td>
+    <td align="center">
+      <img src="https://www.bing.com/th?id=OHR.ChoptaTrek_ROW6665613614_UHD.jpg" alt="Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand purohit/Getty Images)" /><br>
+      2026-12-11 <a href="https://www.bing.com/th?id=OHR.ChoptaTrek_ROW6665613614_UHD.jpg">Download</a>
+    </td>
     <td></td>
   </tr>
 </table>
