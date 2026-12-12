@@ -48,7 +48,10 @@
       <img src="https://www.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_UHD.jpg" alt="喜马拉雅山群峰全景，摄于乔普塔，北阿坎德邦，印度 (© anand purohit/Getty Images)" /><br>
       2026-12-10 <a href="https://www.bing.com/th?id=OHR.ChoptaTrek_ZH-CN8677683769_UHD.jpg">Download</a>
     </td>
-    <td></td>
+    <td align="center">
+      <img src="https://www.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_UHD.jpg" alt="一品红植株 (© egiadone/Getty Images)" /><br>
+      2026-12-11 <a href="https://www.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_UHD.jpg">Download</a>
+    </td>
     <td></td>
   </tr>
 </table>

@@ -52,6 +52,9 @@
       <img src="https://www.bing.com/th?id=OHR.ChoptaTrek_ROW6665613614_UHD.jpg" alt="Panoramic view of Himalayan peaks from Chopta, Uttarakhand, India (© anand purohit/Getty Images)" /><br>
       2026-12-11 <a href="https://www.bing.com/th?id=OHR.ChoptaTrek_ROW6665613614_UHD.jpg">Download</a>
     </td>
-    <td></td>
+    <td align="center">
+      <img src="https://www.bing.com/th?id=OHR.PoinsettiaSparkle_ROW0328950032_UHD.jpg" alt="Poinsettia plant (© egiadone/Getty Images)" /><br>
+      2026-12-12 <a href="https://www.bing.com/th?id=OHR.PoinsettiaSparkle_ROW0328950032_UHD.jpg">Download</a>
+    </td>
   </tr>
 </table>
