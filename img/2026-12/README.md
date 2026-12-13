@@ -57,4 +57,12 @@
       2026-12-12 <a href="https://www.bing.com/th?id=OHR.PoinsettiaSparkle_ROW0328950032_UHD.jpg">Download</a>
     </td>
   </tr>
+  <tr>
+    <td align="center">
+      <img src="https://www.bing.com/th?id=OHR.FourGait_ROW7180202384_UHD.jpg" alt="Icelandic horses at sunset (© Jude Limage/Getty Images)" /><br>
+      2026-12-13 <a href="https://www.bing.com/th?id=OHR.FourGait_ROW7180202384_UHD.jpg">Download</a>
+    </td>
+    <td></td>
+    <td></td>
+  </tr>
 </table>

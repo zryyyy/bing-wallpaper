@@ -52,6 +52,9 @@
       <img src="https://www.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_UHD.jpg" alt="一品红植株 (© egiadone/Getty Images)" /><br>
       2026-12-11 <a href="https://www.bing.com/th?id=OHR.PoinsettiaSparkle_ZH-CN6550906902_UHD.jpg">Download</a>
     </td>
-    <td></td>
+    <td align="center">
+      <img src="https://www.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_UHD.jpg" alt="夕阳下的冰岛马 (© Jude Limage/Getty Images)" /><br>
+      2026-12-12 <a href="https://www.bing.com/th?id=OHR.FourGait_ZH-CN9285391293_UHD.jpg">Download</a>
+    </td>
   </tr>
 </table>
