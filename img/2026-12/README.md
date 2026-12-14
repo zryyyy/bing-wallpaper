@@ -62,7 +62,10 @@
       <img src="https://www.bing.com/th?id=OHR.FourGait_ROW7180202384_UHD.jpg" alt="Icelandic horses at sunset (© Jude Limage/Getty Images)" /><br>
       2026-12-13 <a href="https://www.bing.com/th?id=OHR.FourGait_ROW7180202384_UHD.jpg">Download</a>
     </td>
-    <td></td>
+    <td align="center">
+      <img src="https://www.bing.com/th?id=OHR.CarduelisFlammea_ROW5778148476_UHD.jpg" alt="Common redpoll perched in alder during a snowstorm in New York, USA (© Marie Read/Minden Pictures)" /><br>
+      2026-12-14 <a href="https://www.bing.com/th?id=OHR.CarduelisFlammea_ROW5778148476_UHD.jpg">Download</a>
+    </td>
     <td></td>
   </tr>
 </table>
