@@ -1,10 +1,5 @@
 [
   {
-    "date": "20261116",
-    "url": "https://www.bing.com/th?id=OHR.GilaCliff_ROW5960011422_UHD.jpg",
-    "copyright": "Gila Cliff Dwellings National Monument, New Mexico, USA (© Chiara Salvadori/Getty Images)"
-  },
-  {
     "date": "20261117",
     "url": "https://www.bing.com/th?id=OHR.TrailCedars_ROW6107816047_UHD.jpg",
     "copyright": "Trail of the Cedars, Glacier National Park, Montana, USA (© DBushue Photography/Getty Images)"
@@ -148,5 +143,10 @@
     "date": "20261215",
     "url": "https://www.bing.com/th?id=OHR.BigSurWild_ROW7599844202_UHD.jpg",
     "copyright": "Big Sur, California, USA (© kanonsky/Getty Images)"
+  },
+  {
+    "date": "20261216",
+    "url": "https://www.bing.com/th?id=OHR.Pokljuka_ROW6861386147_UHD.jpg",
+    "copyright": "Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)"
   }
 ]

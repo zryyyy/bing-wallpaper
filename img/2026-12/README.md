@@ -71,4 +71,12 @@
       2026-12-15 <a href="https://www.bing.com/th?id=OHR.BigSurWild_ROW7599844202_UHD.jpg">Download</a>
     </td>
   </tr>
+  <tr>
+    <td align="center">
+      <img src="https://www.bing.com/th?id=OHR.Pokljuka_ROW6861386147_UHD.jpg" alt="Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)" /><br>
+      2026-12-16 <a href="https://www.bing.com/th?id=OHR.Pokljuka_ROW6861386147_UHD.jpg">Download</a>
+    </td>
+    <td></td>
+    <td></td>
+  </tr>
 </table>
