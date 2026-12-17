@@ -71,4 +71,12 @@
       2026-12-15 <a href="https://www.bing.com/th?id=OHR.Pokljuka_ZH-CN4637610167_UHD.jpg">Download</a>
     </td>
   </tr>
+  <tr>
+    <td align="center">
+      <img src="https://www.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_UHD.jpg" alt="第一只见川桥梁，福岛县，日本 (© iStock/Getty Images Plus)" /><br>
+      2026-12-16 <a href="https://www.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_UHD.jpg">Download</a>
+    </td>
+    <td></td>
+    <td></td>
+  </tr>
 </table>
