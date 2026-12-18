@@ -76,7 +76,10 @@
       <img src="https://www.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_UHD.jpg" alt="第一只见川桥梁，福岛县，日本 (© iStock/Getty Images Plus)" /><br>
       2026-12-16 <a href="https://www.bing.com/th?id=OHR.TadamiLineTrain_ZH-CN5194778899_UHD.jpg">Download</a>
     </td>
-    <td></td>
+    <td align="center">
+      <img src="https://www.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_UHD.jpg" alt="韦内雷港，拉斯佩齐亚，意大利 (© Sean Pavone/Getty Images)" /><br>
+      2026-12-17 <a href="https://www.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_UHD.jpg">Download</a>
+    </td>
     <td></td>
   </tr>
 </table>

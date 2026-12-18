@@ -76,7 +76,10 @@
       <img src="https://www.bing.com/th?id=OHR.Pokljuka_ROW6861386147_UHD.jpg" alt="Spruce forest and mountains at sunrise, Pokljuka, Slovenia (© 24K-Production/Alamy)" /><br>
       2026-12-16 <a href="https://www.bing.com/th?id=OHR.Pokljuka_ROW6861386147_UHD.jpg">Download</a>
     </td>
-    <td></td>
+    <td align="center">
+      <img src="https://www.bing.com/th?id=OHR.BosqueGeese_ROW7807907805_UHD.jpg" alt="Snow geese fly in Bosque del Apache wildlife refuge, New Mexico, USA (© John Morrison/Getty Images)" /><br>
+      2026-12-17 <a href="https://www.bing.com/th?id=OHR.BosqueGeese_ROW7807907805_UHD.jpg">Download</a>
+    </td>
     <td></td>
   </tr>
 </table>
