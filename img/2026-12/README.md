@@ -80,6 +80,9 @@
       <img src="https://www.bing.com/th?id=OHR.BosqueGeese_ROW7807907805_UHD.jpg" alt="Snow geese fly in Bosque del Apache wildlife refuge, New Mexico, USA (© John Morrison/Getty Images)" /><br>
       2026-12-17 <a href="https://www.bing.com/th?id=OHR.BosqueGeese_ROW7807907805_UHD.jpg">Download</a>
     </td>
-    <td></td>
+    <td align="center">
+      <img src="https://www.bing.com/th?id=OHR.PortoVenere_ROW7918861054_UHD.jpg" alt="Porto Venere, La Spezia, Italy (© Sean Pavone/Getty Images)" /><br>
+      2026-12-18 <a href="https://www.bing.com/th?id=OHR.PortoVenere_ROW7918861054_UHD.jpg">Download</a>
+    </td>
   </tr>
 </table>

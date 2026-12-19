@@ -80,6 +80,9 @@
       <img src="https://www.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_UHD.jpg" alt="韦内雷港，拉斯佩齐亚，意大利 (© Sean Pavone/Getty Images)" /><br>
       2026-12-17 <a href="https://www.bing.com/th?id=OHR.PortoVenere_ZH-CN2256584154_UHD.jpg">Download</a>
     </td>
-    <td></td>
+    <td align="center">
+      <img src="https://www.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_UHD.jpg" alt="两只正在爬树的大熊猫，四川省，中国 (© Juan Carlos Munoz/Minden)" /><br>
+      2026-12-18 <a href="https://www.bing.com/th?id=OHR.Ailuropoda_ZH-CN5419382955_UHD.jpg">Download</a>
+    </td>
   </tr>
 </table>
