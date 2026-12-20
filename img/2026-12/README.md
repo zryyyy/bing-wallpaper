@@ -85,4 +85,12 @@
       2026-12-18 <a href="https://www.bing.com/th?id=OHR.PortoVenere_ROW7918861054_UHD.jpg">Download</a>
     </td>
   </tr>
+  <tr>
+    <td align="center">
+      <img src="https://www.bing.com/th?id=OHR.Ailuropoda_ROW8091279909_UHD.jpg" alt="Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)" /><br>
+      2026-12-19 <a href="https://www.bing.com/th?id=OHR.Ailuropoda_ROW8091279909_UHD.jpg">Download</a>
+    </td>
+    <td></td>
+    <td></td>
+  </tr>
 </table>
