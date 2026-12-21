@@ -90,7 +90,10 @@
       <img src="https://www.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_UHD.jpg" alt="哈姆诺伊上空的北极光，挪威 (© Piotr Krzeslak/Shutterstock)" /><br>
       2026-12-19 <a href="https://www.bing.com/th?id=OHR.Hamnoy_ZH-CN5658619076_UHD.jpg">Download</a>
     </td>
-    <td></td>
+    <td align="center">
+      <img src="https://www.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_UHD.jpg" alt="梦莲湖，班夫国家公园，加拿大 (© sara_winter/Getty Images)" /><br>
+      2026-12-20 <a href="https://www.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_UHD.jpg">Download</a>
+    </td>
     <td></td>
   </tr>
 </table>

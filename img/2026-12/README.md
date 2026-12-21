@@ -90,7 +90,10 @@
       <img src="https://www.bing.com/th?id=OHR.Ailuropoda_ROW8091279909_UHD.jpg" alt="Two giant pandas climbing a tree, Sichuan, China (© Juan Carlos Munoz/Minden)" /><br>
       2026-12-19 <a href="https://www.bing.com/th?id=OHR.Ailuropoda_ROW8091279909_UHD.jpg">Download</a>
     </td>
-    <td></td>
+    <td align="center">
+      <img src="https://www.bing.com/th?id=OHR.Hamnoy_ROW8251071023_UHD.jpg" alt="Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)" /><br>
+      2026-12-20 <a href="https://www.bing.com/th?id=OHR.Hamnoy_ROW8251071023_UHD.jpg">Download</a>
+    </td>
     <td></td>
   </tr>
 </table>
