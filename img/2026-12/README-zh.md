@@ -94,6 +94,9 @@
       <img src="https://www.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_UHD.jpg" alt="梦莲湖，班夫国家公园，加拿大 (© sara_winter/Getty Images)" /><br>
       2026-12-20 <a href="https://www.bing.com/th?id=OHR.BNPsunrise_ZH-CN2905271043_UHD.jpg">Download</a>
     </td>
-    <td></td>
+    <td align="center">
+      <img src="https://www.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_UHD.jpg" alt="七孔桥，昆明湖，颐和园，北京，中国 (© bingdian/Getty Images)" /><br>
+      2026-12-21 <a href="https://www.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_UHD.jpg">Download</a>
+    </td>
   </tr>
 </table>

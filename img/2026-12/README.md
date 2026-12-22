@@ -94,6 +94,9 @@
       <img src="https://www.bing.com/th?id=OHR.Hamnoy_ROW8251071023_UHD.jpg" alt="Aurora borealis over Hamnøy in Norway (© Piotr Krzeslak/Shutterstock)" /><br>
       2026-12-20 <a href="https://www.bing.com/th?id=OHR.Hamnoy_ROW8251071023_UHD.jpg">Download</a>
     </td>
-    <td></td>
+    <td align="center">
+      <img src="https://www.bing.com/th?id=OHR.KunmingSolstice_ROW8439409685_UHD.jpg" alt="The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)" /><br>
+      2026-12-21 <a href="https://www.bing.com/th?id=OHR.KunmingSolstice_ROW8439409685_UHD.jpg">Download</a>
+    </td>
   </tr>
 </table>
