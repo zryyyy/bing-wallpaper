@@ -1,10 +1,5 @@
 [
   {
-    "date": "20261122",
-    "url": "https://www.bing.com/th?id=OHR.GreenIceberg_ROW6926688504_UHD.jpg",
-    "copyright": "Icebergs, Ilulissat, Greenland (© James Yu/Getty Images)"
-  },
-  {
     "date": "20261123",
     "url": "https://www.bing.com/th?id=OHR.FibonacciFern_ROW6425813382_UHD.jpg",
     "copyright": "Fiddlehead fern (© Reza Saputra/Getty Images)"
@@ -148,5 +143,10 @@
     "date": "20261221",
     "url": "https://www.bing.com/th?id=OHR.KunmingSolstice_ROW8439409685_UHD.jpg",
     "copyright": "The Seventeen-Arch Bridge over Kunming Lake in Beijing Summer Palace, China (© bingdian/Getty Images)"
+  },
+  {
+    "date": "20261222",
+    "url": "https://www.bing.com/th?id=OHR.Campeche_ROW8623254820_UHD.jpg",
+    "copyright": "Florianópolis, Campeche Beach, Brazil (© MaRabelo/Getty Images)"
   }
 ]

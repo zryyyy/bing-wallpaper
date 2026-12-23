@@ -99,4 +99,12 @@
       2026-12-21 <a href="https://www.bing.com/th?id=OHR.KunmingSolstice_ZH-CN2654615633_UHD.jpg">Download</a>
     </td>
   </tr>
+  <tr>
+    <td align="center">
+      <img src="https://www.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_UHD.jpg" alt="穹顶餐厅，爱丁堡，苏格兰 (© Chris Mitchell Photography/Getty Images)" /><br>
+      2026-12-22 <a href="https://www.bing.com/th?id=OHR.EdinburghHoliday_ZH-CN6209444620_UHD.jpg">Download</a>
+    </td>
+    <td></td>
+    <td></td>
+  </tr>
 </table>

@@ -99,4 +99,12 @@
       2026-12-21 <a href="https://www.bing.com/th?id=OHR.KunmingSolstice_ROW8439409685_UHD.jpg">Download</a>
     </td>
   </tr>
+  <tr>
+    <td align="center">
+      <img src="https://www.bing.com/th?id=OHR.Campeche_ROW8623254820_UHD.jpg" alt="Florianópolis, Campeche Beach, Brazil (© MaRabelo/Getty Images)" /><br>
+      2026-12-22 <a href="https://www.bing.com/th?id=OHR.Campeche_ROW8623254820_UHD.jpg">Download</a>
+    </td>
+    <td></td>
+    <td></td>
+  </tr>
 </table>
