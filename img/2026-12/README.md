@@ -104,7 +104,10 @@
       <img src="https://www.bing.com/th?id=OHR.Campeche_ROW8623254820_UHD.jpg" alt="Florianópolis, Campeche Beach, Brazil (© MaRabelo/Getty Images)" /><br>
       2026-12-22 <a href="https://www.bing.com/th?id=OHR.Campeche_ROW8623254820_UHD.jpg">Download</a>
     </td>
-    <td></td>
+    <td align="center">
+      <img src="https://www.bing.com/th?id=OHR.IcelandBraided_ROW8722177099_UHD.jpg" alt="Braided glacial rivers flowing in Iceland (© Guang Cao/Getty Images)" /><br>
+      2026-12-23 <a href="https://www.bing.com/th?id=OHR.IcelandBraided_ROW8722177099_UHD.jpg">Download</a>
+    </td>
     <td></td>
   </tr>
 </table>
