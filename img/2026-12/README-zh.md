@@ -108,6 +108,9 @@
       <img src="https://www.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_UHD.jpg" alt="圣诞集市上的雪花球，萨尔茨堡，奥地利 (© George Pachantouris/Getty Images)" /><br>
       2026-12-23 <a href="https://www.bing.com/th?id=OHR.SantaStockings_ZH-CN9883648008_UHD.jpg">Download</a>
     </td>
-    <td></td>
+    <td align="center">
+      <img src="https://www.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_UHD.jpg" alt="冬日里的驯鹿，拉普兰大区，芬兰 (© Oliver Borchert/Shutterstock)" /><br>
+      2026-12-24 <a href="https://www.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_UHD.jpg">Download</a>
+    </td>
   </tr>
 </table>

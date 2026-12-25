@@ -108,6 +108,9 @@
       <img src="https://www.bing.com/th?id=OHR.IcelandBraided_ROW8722177099_UHD.jpg" alt="Braided glacial rivers flowing in Iceland (© Guang Cao/Getty Images)" /><br>
       2026-12-23 <a href="https://www.bing.com/th?id=OHR.IcelandBraided_ROW8722177099_UHD.jpg">Download</a>
     </td>
-    <td></td>
+    <td align="center">
+      <img src="https://www.bing.com/th?id=OHR.TadamiLineTrain_ROW7513799688_UHD.jpg" alt="First Tadami River Bridge, Fukushima Prefecture, Japan (© iStock/Getty Images Plus)" /><br>
+      2026-12-24 <a href="https://www.bing.com/th?id=OHR.TadamiLineTrain_ROW7513799688_UHD.jpg">Download</a>
+    </td>
   </tr>
 </table>
