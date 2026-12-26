@@ -113,4 +113,12 @@
       2026-12-24 <a href="https://www.bing.com/th?id=OHR.TadamiLineTrain_ROW7513799688_UHD.jpg">Download</a>
     </td>
   </tr>
+  <tr>
+    <td align="center">
+      <img src="https://www.bing.com/th?id=OHR.LittleReindeer_ROW4983732946_UHD.jpg" alt="Reindeer in winter, Lapland, Finland (© Oliver Borchert/Shutterstock)" /><br>
+      2026-12-25 <a href="https://www.bing.com/th?id=OHR.LittleReindeer_ROW4983732946_UHD.jpg">Download</a>
+    </td>
+    <td></td>
+    <td></td>
+  </tr>
 </table>

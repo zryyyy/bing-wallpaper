@@ -113,4 +113,12 @@
       2026-12-24 <a href="https://www.bing.com/th?id=OHR.LittleReindeer_ZH-CN2132257653_UHD.jpg">Download</a>
     </td>
   </tr>
+  <tr>
+    <td align="center">
+      <img src="https://www.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_UHD.jpg" alt="峰区国家公园，德比郡，英格兰 (© Pete Rowbottom/Getty Images)" /><br>
+      2026-12-25 <a href="https://www.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_UHD.jpg">Download</a>
+    </td>
+    <td></td>
+    <td></td>
+  </tr>
 </table>
