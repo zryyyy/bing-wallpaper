@@ -118,7 +118,10 @@
       <img src="https://www.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_UHD.jpg" alt="峰区国家公园，德比郡，英格兰 (© Pete Rowbottom/Getty Images)" /><br>
       2026-12-25 <a href="https://www.bing.com/th?id=OHR.DerbyshireSnow_ZH-CN5725497492_UHD.jpg">Download</a>
     </td>
-    <td></td>
+    <td align="center">
+      <img src="https://www.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_UHD.jpg" alt="北极光，伊卢利萨特上空，格陵兰岛 (© nevereverro/Getty Images)" /><br>
+      2026-12-26 <a href="https://www.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_UHD.jpg">Download</a>
+    </td>
     <td></td>
   </tr>
 </table>
