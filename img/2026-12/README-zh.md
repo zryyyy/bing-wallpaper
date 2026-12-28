@@ -122,6 +122,9 @@
       <img src="https://www.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_UHD.jpg" alt="北极光，伊卢利萨特上空，格陵兰岛 (© nevereverro/Getty Images)" /><br>
       2026-12-26 <a href="https://www.bing.com/th?id=OHR.GreenlandAurora_ZH-CN4310467098_UHD.jpg">Download</a>
     </td>
-    <td></td>
+    <td align="center">
+      <img src="https://www.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_UHD.jpg" alt="萨斯巴胡神庙，瓜廖尔堡，中央邦，印度 (© ImagesofIndia/Shutterstock)" /><br>
+      2026-12-27 <a href="https://www.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_UHD.jpg">Download</a>
+    </td>
   </tr>
 </table>

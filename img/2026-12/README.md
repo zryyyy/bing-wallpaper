@@ -122,6 +122,9 @@
       <img src="https://www.bing.com/th?id=OHR.DerbyshireSnow_ROW5087879315_UHD.jpg" alt="Peak District National Park, Derbyshire, England (© Pete Rowbottom/Getty Images)" /><br>
       2026-12-26 <a href="https://www.bing.com/th?id=OHR.DerbyshireSnow_ROW5087879315_UHD.jpg">Download</a>
     </td>
-    <td></td>
+    <td align="center">
+      <img src="https://www.bing.com/th?id=OHR.GreenlandAurora_ROW5172590623_UHD.jpg" alt="Aurora borealis over Ilulissat, Greenland (© nevereverro/Getty Images)" /><br>
+      2026-12-27 <a href="https://www.bing.com/th?id=OHR.GreenlandAurora_ROW5172590623_UHD.jpg">Download</a>
+    </td>
   </tr>
 </table>
