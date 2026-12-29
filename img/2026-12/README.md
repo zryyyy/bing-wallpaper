@@ -127,4 +127,12 @@
       2026-12-27 <a href="https://www.bing.com/th?id=OHR.GreenlandAurora_ROW5172590623_UHD.jpg">Download</a>
     </td>
   </tr>
+  <tr>
+    <td align="center">
+      <img src="https://www.bing.com/th?id=OHR.Nymphaeaceae_ROW5263027403_UHD.jpg" alt="Water lily leaves in the Amazon rainforest, Belém, Brazil (© Paulo Amorim/Getty Images)" /><br>
+      2026-12-28 <a href="https://www.bing.com/th?id=OHR.Nymphaeaceae_ROW5263027403_UHD.jpg">Download</a>
+    </td>
+    <td></td>
+    <td></td>
+  </tr>
 </table>

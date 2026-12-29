@@ -127,4 +127,12 @@
       2026-12-27 <a href="https://www.bing.com/th?id=OHR.GwaliorTemple_ZH-CN4486212672_UHD.jpg">Download</a>
     </td>
   </tr>
+  <tr>
+    <td align="center">
+      <img src="https://www.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_UHD.jpg" alt="巧克力山，薄荷岛，菲律宾 (© Maciej Rutkowski/Getty Images)" /><br>
+      2026-12-28 <a href="https://www.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_UHD.jpg">Download</a>
+    </td>
+    <td></td>
+    <td></td>
+  </tr>
 </table>
