@@ -132,7 +132,10 @@
       <img src="https://www.bing.com/th?id=OHR.Nymphaeaceae_ROW5263027403_UHD.jpg" alt="Water lily leaves in the Amazon rainforest, Belém, Brazil (© Paulo Amorim/Getty Images)" /><br>
       2026-12-28 <a href="https://www.bing.com/th?id=OHR.Nymphaeaceae_ROW5263027403_UHD.jpg">Download</a>
     </td>
-    <td></td>
+    <td align="center">
+      <img src="https://www.bing.com/th?id=OHR.BoholHills_ROW5182285051_UHD.jpg" alt="Chocolate Hills in Bohol, Philippines (© Maciej Rutkowski/Getty Images)" /><br>
+      2026-12-29 <a href="https://www.bing.com/th?id=OHR.BoholHills_ROW5182285051_UHD.jpg">Download</a>
+    </td>
     <td></td>
   </tr>
 </table>

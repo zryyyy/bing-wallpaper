@@ -132,7 +132,10 @@
       <img src="https://www.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_UHD.jpg" alt="巧克力山，薄荷岛，菲律宾 (© Maciej Rutkowski/Getty Images)" /><br>
       2026-12-28 <a href="https://www.bing.com/th?id=OHR.BoholHills_ZH-CN4967737103_UHD.jpg">Download</a>
     </td>
-    <td></td>
+    <td align="center">
+      <img src="https://www.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_UHD.jpg" alt="卡拉肖堡，阿布鲁佐大区，意大利 (© Robert Harding/Adobe Stock)" /><br>
+      2026-12-29 <a href="https://www.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_UHD.jpg">Download</a>
+    </td>
     <td></td>
   </tr>
 </table>
