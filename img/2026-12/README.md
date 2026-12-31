@@ -136,6 +136,9 @@
       <img src="https://www.bing.com/th?id=OHR.BoholHills_ROW5182285051_UHD.jpg" alt="Chocolate Hills in Bohol, Philippines (© Maciej Rutkowski/Getty Images)" /><br>
       2026-12-29 <a href="https://www.bing.com/th?id=OHR.BoholHills_ROW5182285051_UHD.jpg">Download</a>
     </td>
-    <td></td>
+    <td align="center">
+      <img src="https://www.bing.com/th?id=OHR.CastleCalascio_ROW5486259144_UHD.jpg" alt="Rocca Calascio castle, Abruzzo, Italy (© Robert Harding/Adobe Stock)" /><br>
+      2026-12-30 <a href="https://www.bing.com/th?id=OHR.CastleCalascio_ROW5486259144_UHD.jpg">Download</a>
+    </td>
   </tr>
 </table>

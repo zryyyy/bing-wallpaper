@@ -1,10 +1,5 @@
 [
   {
-    "date": "20261130",
-    "url": "https://www.bing.com/th?id=OHR.EmperorAntarctica_ZH-CN2597241765_UHD.jpg",
-    "copyright": "帝企鹅，毛德皇后地，南极洲 (© Stefan Christmann/Nature Picture Library)"
-  },
-  {
     "date": "20261201",
     "url": "https://www.bing.com/th?id=OHR.ValettaSunrise_ZH-CN2806828520_UHD.jpg",
     "copyright": "瓦莱塔历史名城，马耳他 (© RudyBalasko/Getty Images)"
@@ -148,5 +143,10 @@
     "date": "20261229",
     "url": "https://www.bing.com/th?id=OHR.CastleCalascio_ZH-CN6979266451_UHD.jpg",
     "copyright": "卡拉肖堡，阿布鲁佐大区，意大利 (© Robert Harding/Adobe Stock)"
+  },
+  {
+    "date": "20261230",
+    "url": "https://www.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_UHD.jpg",
+    "copyright": "跨年夜午夜的大本钟，伦敦，英格兰 (© oversnap/Getty Images)"
   }
 ]
