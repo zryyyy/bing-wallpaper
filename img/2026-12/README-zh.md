@@ -141,4 +141,12 @@
       2026-12-30 <a href="https://www.bing.com/th?id=OHR.LondonNYE_ZH-CN5407461757_UHD.jpg">Download</a>
     </td>
   </tr>
+  <tr>
+    <td align="center">
+      <img src="https://www.bing.com/th?id=OHR.TreeLions_ZH-CN7162636551_UHD.jpg" alt="在树上休息的狮子，塞伦盖蒂国家公园，坦桑尼亚 (© Photoservice/Getty Images Plus)" /><br>
+      2026-12-31 <a href="https://www.bing.com/th?id=OHR.TreeLions_ZH-CN7162636551_UHD.jpg">Download</a>
+    </td>
+    <td></td>
+    <td></td>
+  </tr>
 </table>

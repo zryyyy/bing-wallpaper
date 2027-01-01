@@ -1,10 +1,5 @@
 [
   {
-    "date": "20261202",
-    "url": "https://www.bing.com/th?id=OHR.ValettaSunrise_EN-GB2954604986_UHD.jpg",
-    "copyright": "The historic city of Valletta, Malta (© RudyBalasko/Getty Images)"
-  },
-  {
     "date": "20261203",
     "url": "https://www.bing.com/th?id=OHR.FicasBenghalensis_EN-GB5925866069_UHD.jpg",
     "copyright": "Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures)"
@@ -148,5 +143,10 @@
     "date": "20261231",
     "url": "https://www.bing.com/th?id=OHR.LondonNYE_EN-GB4428693194_UHD.jpg",
     "copyright": "Big Ben at midnight on New Year's Eve, London (© oversnap/Getty Images)"
+  },
+  {
+    "date": "20270101",
+    "url": "https://www.bing.com/th?id=OHR.TreeLions_EN-GB1743366444_UHD.jpg",
+    "copyright": "Lions resting in a tree, Serengeti National Park, Tanzania (© Photoservice/Getty Images Plus)"
   }
 ]

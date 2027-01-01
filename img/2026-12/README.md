@@ -141,4 +141,12 @@
       2026-12-30 <a href="https://www.bing.com/th?id=OHR.CastleCalascio_ROW5486259144_UHD.jpg">Download</a>
     </td>
   </tr>
+  <tr>
+    <td align="center">
+      <img src="https://www.bing.com/th?id=OHR.LondonNYE_ROW5579559017_UHD.jpg" alt="Big Ben at midnight on New Year's Eve, London, England (© oversnap/Getty Images)" /><br>
+      2026-12-31 <a href="https://www.bing.com/th?id=OHR.LondonNYE_ROW5579559017_UHD.jpg">Download</a>
+    </td>
+    <td></td>
+    <td></td>
+  </tr>
 </table>

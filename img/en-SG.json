@@ -1,10 +1,5 @@
 [
   {
-    "date": "20261201",
-    "url": "https://www.bing.com/th?id=OHR.EmperorAntarctica_ROW7975409903_UHD.jpg",
-    "copyright": "Emperor penguins, Queen Maud Land, Antarctica (© Stefan Christmann/Nature Picture Library)"
-  },
-  {
     "date": "20261202",
     "url": "https://www.bing.com/th?id=OHR.LimestonePhilippines_ROW9042129941_UHD.jpg",
     "copyright": "Lagoons and limestone cliffs, Coron, Palawan, Philippines (© R.M. Nunes/Getty Images)"
@@ -148,5 +143,10 @@
     "date": "20261230",
     "url": "https://www.bing.com/th?id=OHR.CastleCalascio_ROW5486259144_UHD.jpg",
     "copyright": "Rocca Calascio castle, Abruzzo, Italy (© Robert Harding/Adobe Stock)"
+  },
+  {
+    "date": "20261231",
+    "url": "https://www.bing.com/th?id=OHR.LondonNYE_ROW5579559017_UHD.jpg",
+    "copyright": "Big Ben at midnight on New Year's Eve, London, England (© oversnap/Getty Images)"
   }
 ]
