@@ -1,10 +1,5 @@
 [
   {
-    "date": "20261203",
-    "url": "https://www.bing.com/th?id=OHR.FicasBenghalensis_EN-GB5925866069_UHD.jpg",
-    "copyright": "Indian banyan tree on arch ruin, Ranthambore National Park, India (© Vincent Grafhorst/Minden Pictures)"
-  },
-  {
     "date": "20261204",
     "url": "https://www.bing.com/th?id=OHR.CheetahLove_EN-GB3627847747_UHD.jpg",
     "copyright": "Cheetah female and cub, Samburu, Kenya (© Andy Rouse/Nature Picture Library)"
@@ -148,5 +143,10 @@
     "date": "20270101",
     "url": "https://www.bing.com/th?id=OHR.TreeLions_EN-GB1743366444_UHD.jpg",
     "copyright": "Lions resting in a tree, Serengeti National Park, Tanzania (© Photoservice/Getty Images Plus)"
+  },
+  {
+    "date": "20270102",
+    "url": "https://www.bing.com/th?id=OHR.BlancMassif_EN-GB4682231817_UHD.jpg",
+    "copyright": "Mont Blanc massif reflected in Lacs des Chéserys, Chamonix, Haute Savoie, France (© Roberto Moiola/Getty Images)"
   }
 ]
